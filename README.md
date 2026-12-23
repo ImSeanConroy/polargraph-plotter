@@ -1,4 +1,4 @@
-# polargraph-plotter
+# Polargraph Plotter
 
 A polargraph pen plotter driven by an Arduino, controlled from a small Flask server over USB serial.
 
